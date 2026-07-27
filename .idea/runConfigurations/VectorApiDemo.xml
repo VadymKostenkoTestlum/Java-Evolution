@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="VectorApiDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="VectorApiDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="--add-modules jdk.incubator.vector" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/demos/performance-runtime/vector-api/test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

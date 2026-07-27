@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java8 DateTimeDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="java8.datetime.DateTimeDemo" />
+    <module name="java26Test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="NewDemo Java26 PrimitivePatterns" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="newDemo.java26.primitivepatterns.Java26PrimitivePatternsDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="--enable-preview" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

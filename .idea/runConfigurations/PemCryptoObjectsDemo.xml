@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="PemCryptoObjectsDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="PemCryptoObjectsDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="--enable-preview" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/demos/network-security/pem-crypto-objects/test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

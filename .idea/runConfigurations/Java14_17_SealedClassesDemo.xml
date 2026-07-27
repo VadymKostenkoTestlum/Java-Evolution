@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java14_17 SealedClassesDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="java14_17.sealed.SealedClassesDemo" />
+    <module name="java26Test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

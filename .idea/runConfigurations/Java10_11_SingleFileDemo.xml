@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java10_11 SingleFileDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="SingleFileDemo" />
+    <module name="java26Test" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/java10_11/singlefile" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

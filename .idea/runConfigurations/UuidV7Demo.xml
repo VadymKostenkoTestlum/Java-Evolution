@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="UuidV7Demo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="UuidV7Demo" />
+    <module name="java26Test" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/demos/language-api/uuidv7/test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

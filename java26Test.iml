@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/language-api/primitive-patterns/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/language-api/lazy-constants/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/language-api/pem/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/language-api/structured-concurrency/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/language-api/uuidv7/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/language-api/process-autocloseable/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/network-security/http3-client/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/network-security/pem-crypto-objects/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/network-security/final-field-mutation/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/network-security/filechannel-body-publisher/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/performance-runtime/vector-api/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/performance-runtime/g1-throughput/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/performance-runtime/aot-object-cache/test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/demos/performance-runtime/virtual-thread-class-initializer/test" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

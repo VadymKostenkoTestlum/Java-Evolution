@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="VirtualThreadClassInitializerDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="VirtualThreadClassInitializerDemo" />
+    <module name="java26Test" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/demos/performance-runtime/virtual-thread-class-initializer/test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

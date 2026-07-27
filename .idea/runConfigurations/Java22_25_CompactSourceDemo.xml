@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java22_25 CompactSourceDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="CompactSourceDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="--enable-preview" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/java22_25/compactsource" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

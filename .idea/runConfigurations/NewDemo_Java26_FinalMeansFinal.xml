@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="NewDemo Java26 FinalMeansFinal" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="newDemo.java26.finalfields.Java26FinalMeansFinalDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="--enable-preview --illegal-final-field-mutation=deny" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java8 OptionalDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="java8.optional.OptionalDemo" />
+    <module name="java26Test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

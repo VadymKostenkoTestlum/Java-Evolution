@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="G1ThroughputDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="G1ThroughputDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="-Xms128m -Xmx128m -XX:+UseG1GC -Xlog:gc" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/demos/performance-runtime/g1-throughput/test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java22_25 ScopedValuesDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="java22_25.scopedvalues.ScopedValuesDemo" />
+    <module name="java26Test" />
+    <option name="VM_PARAMETERS" value="--enable-preview" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

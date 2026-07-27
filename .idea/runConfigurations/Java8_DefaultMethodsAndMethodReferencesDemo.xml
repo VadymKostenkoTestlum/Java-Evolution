@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Java8 DefaultMethodsAndMethodReferencesDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="java8.defaultmethods.DefaultMethodsAndMethodReferencesDemo" />
+    <module name="java26Test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

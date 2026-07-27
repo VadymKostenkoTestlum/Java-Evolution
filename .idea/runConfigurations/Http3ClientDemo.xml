@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Http3ClientDemo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="Http3ClientDemo" />
+    <module name="java26Test" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/demos/network-security/http3-client/test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

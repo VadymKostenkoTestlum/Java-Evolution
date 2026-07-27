@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="NewDemo Java10 Var" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="newDemo.java10_11.var.Java10VarDemo" />
+    <module name="java26Test" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

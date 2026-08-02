@@ -20,3 +20,9 @@ Files:
 - `OldUserDto.java` - old boilerplate style.
 - `UserDto.java` - record version.
 - `Money.java` - record with compact constructor validation.
+
+## Official documentation
+
+- [Records language guide](https://docs.oracle.com/en/java/javase/17/language/records.html)
+- [Record API](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Record.html)
+- [Objects utility API](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Objects.html)

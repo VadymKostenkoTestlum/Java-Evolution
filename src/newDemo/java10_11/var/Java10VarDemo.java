@@ -79,7 +79,7 @@ public class Java10VarDemo {
 
         // var missingInitializer; // does not compile
         // var nullable = null;    // does not compile
-        // message = 42;           // does not compile, message is String
+        // message = 11;           // does not compile, message is String
 
         // Presentation point:
         // var is local-variable type inference, not dynamic typing.

@@ -20,3 +20,11 @@ Recommended live order:
 
 The demo classes contain only presentation scenarios. Models and helper classes
 are placed in separate files.
+
+## Official documentation
+
+- [Switch expressions and statements](https://docs.oracle.com/en/java/javase/17/language/switch-expressions-and-statements.html)
+- [Records](https://docs.oracle.com/en/java/javase/17/language/records.html)
+- [Sealed classes and interfaces](https://docs.oracle.com/en/java/javase/17/language/sealed-classes-and-interfaces.html)
+- [Pattern matching for instanceof](https://docs.oracle.com/en/java/javase/17/language/pattern-matching-instanceof.html)
+- [Java 17 API documentation](https://docs.oracle.com/en/java/javase/17/docs/api/)

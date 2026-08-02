@@ -20,7 +20,7 @@ public class Java21PatternSwitchDemo {
 
         Object[] values = {
                 "hello java",
-                42,
+                11,
                 19.5,
                 null
         };

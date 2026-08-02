@@ -20,3 +20,11 @@ Recommended live order:
 
 Some examples use preview language/API features in JDK 26, so compile and run
 with `--enable-preview`.
+
+## Official documentation
+
+- [Unnamed variables and patterns](https://docs.oracle.com/en/java/javase/22/language/unnamed-variables-and-patterns.html)
+- [Simple source files and instance main methods](https://docs.oracle.com/en/java/javase/24/language/simple-source-files-and-instance-main-methods.html)
+- [Scoped values](https://docs.oracle.com/en/java/javase/25/core/scoped-values.html)
+- [Foreign Function and Memory API](https://docs.oracle.com/en/java/javase/22/core/foreign-function-and-memory-api.html)
+- [Gatherers API](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/stream/Gatherers.html)

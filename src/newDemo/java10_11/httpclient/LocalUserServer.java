@@ -29,7 +29,7 @@ class LocalUserServer implements AutoCloseable {
         ExecutorService executor = Executors.newSingleThreadExecutor();
         HttpServer server = HttpServer.create(new InetSocketAddress("localhost", 0), 0);
 
-        server.createContext("/users/42", new JsonUserHandler());
+        server.createContext("/users/11", new JsonUserHandler());
         server.setExecutor(executor);
         server.start();
 

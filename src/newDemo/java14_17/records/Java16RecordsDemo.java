@@ -26,7 +26,7 @@ public class Java16RecordsDemo {
     private static void oldImmutableDto() {
         System.out.println("=== 1. Before records: immutable DTO boilerplate ===");
 
-        OldUserDto oldUser = new OldUserDto(42, "Ada Lovelace");
+        OldUserDto oldUser = new OldUserDto(11, "Ada Lovelace");
 
         System.out.println(oldUser);
         System.out.println("Name through getter: " + oldUser.getName());
@@ -36,8 +36,8 @@ public class Java16RecordsDemo {
     private static void recordDataCarrier() {
         System.out.println("=== 2. Java 16: record as data carrier ===");
 
-        UserDto user = new UserDto(42, "Ada Lovelace");
-        UserDto sameUser = new UserDto(42, "Ada Lovelace");
+        UserDto user = new UserDto(11, "Ada Lovelace");
+        UserDto sameUser = new UserDto(11, "Ada Lovelace");
 
         System.out.println(user);
         System.out.println("Name through accessor: " + user.name());
@@ -63,8 +63,8 @@ public class Java16RecordsDemo {
     private static void recordAsMapKey() {
         System.out.println("=== 4. Record as Map key ===");
 
-        UserDto user = new UserDto(42, "Ada Lovelace");
-        UserDto sameUser = new UserDto(42, "Ada Lovelace");
+        UserDto user = new UserDto(11, "Ada Lovelace");
+        UserDto sameUser = new UserDto(11, "Ada Lovelace");
 
         Map<UserDto, String> roles = new HashMap<UserDto, String>();
         roles.put(user, "admin");

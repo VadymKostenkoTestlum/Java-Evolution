@@ -50,7 +50,7 @@ public class Java22UnnamedVariablesDemo {
     private static void unnamedPatternComponent() {
         System.out.println("=== 3. Unnamed pattern component ===");
 
-        Object event = new OrderPaid("order-1001", "user-42", 125.50);
+        Object event = new OrderPaid("order-1001", "user-11", 125.50);
 
         // We intentionally ignore userId with `_`.
         if (event instanceof OrderPaid(String orderId, _, double amount)) {

@@ -19,8 +19,8 @@ public class Java26PrimitivePatternsDemo {
         System.out.println("=== JEP 530: primitive patterns in switch ===");
 
         double[] measurements = {
-                42.0,
-                42.5,
+                11.0,
+                11.5,
                 -3.0,
                 1_000_000_000_000.0,
                 Double.NaN

@@ -23,3 +23,11 @@ All examples intentionally avoid newer Java syntax such as `var`, records,
 The demo classes contain only the presentation scenario. Small model classes,
 repositories, and functional interfaces are placed in separate files so the code
 looks closer to a real project structure.
+
+## Official documentation
+
+- [Oracle Java 8 API documentation](https://docs.oracle.com/javase/8/docs/api/)
+- [Functional interfaces package](https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html)
+- [Stream API package](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html)
+- [Date and Time API package](https://docs.oracle.com/javase/8/docs/api/java/time/package-summary.html)
+- [Optional API](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)

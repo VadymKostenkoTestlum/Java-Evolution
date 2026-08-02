@@ -18,3 +18,12 @@ Files:
 
 - `Java8LambdasDemo.java` - presentation scenario.
 - `DiscountPolicy.java` - custom functional interface used by the demo.
+
+## Official documentation
+
+- [FunctionalInterface annotation](https://docs.oracle.com/javase/8/docs/api/java/lang/FunctionalInterface.html)
+- [Runnable](https://docs.oracle.com/javase/8/docs/api/java/lang/Runnable.html)
+- [Predicate](https://docs.oracle.com/javase/8/docs/api/java/util/function/Predicate.html)
+- [Function](https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html)
+- [Consumer](https://docs.oracle.com/javase/8/docs/api/java/util/function/Consumer.html)
+- [Supplier](https://docs.oracle.com/javase/8/docs/api/java/util/function/Supplier.html)

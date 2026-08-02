@@ -62,7 +62,7 @@ public class Java21RecordPatternsDemo {
 
         Object[] events = {
                 new UserCreated(new User("Grace", new Address("New York", "USA"))),
-                new UserDeleted(42),
+                new UserDeleted(11),
                 "not an event"
         };
 

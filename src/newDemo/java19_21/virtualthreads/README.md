@@ -17,3 +17,10 @@ Files:
 - `Java21VirtualThreadsDemo.java` - presentation scenario.
 - `BlockingTask.java` - simulated blocking I/O task.
 - `Timing.java` - small timing helper.
+
+## Official documentation
+
+- [Virtual threads guide](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html)
+- [Thread API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Thread.html)
+- [Executors API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/Executors.html)
+- [ExecutorService API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ExecutorService.html)

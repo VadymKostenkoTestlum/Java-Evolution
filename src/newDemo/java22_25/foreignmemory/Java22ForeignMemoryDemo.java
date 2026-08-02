@@ -25,7 +25,7 @@ public class Java22ForeignMemoryDemo {
         try (Arena arena = Arena.ofConfined()) {
             MemorySegment segment = arena.allocate(ValueLayout.JAVA_INT);
 
-            segment.set(ValueLayout.JAVA_INT, 0, 42);
+            segment.set(ValueLayout.JAVA_INT, 0, 11);
             int value = segment.get(ValueLayout.JAVA_INT, 0);
 
             System.out.println("Value from off-heap memory: " + value);

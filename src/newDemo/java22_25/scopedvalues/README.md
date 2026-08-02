@@ -17,3 +17,9 @@ Files:
 - `Java22ScopedValuesDemo.java` - presentation scenario.
 - `RequestContext.java` - scoped value keys and accessors.
 - `RequestPipeline.java` - controller/service/repository flow.
+
+## Official documentation
+
+- [Scoped values guide](https://docs.oracle.com/en/java/javase/25/core/scoped-values.html)
+- [ScopedValue API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html)
+- [ThreadLocal API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ThreadLocal.html)

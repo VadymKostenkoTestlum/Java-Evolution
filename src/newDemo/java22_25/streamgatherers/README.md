@@ -16,3 +16,9 @@ Files:
 
 - `Java24StreamGatherersDemo.java` - presentation scenario.
 - `NumberSamples.java` - sample data.
+
+## Official documentation
+
+- [Gatherers](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/stream/Gatherers.html)
+- [Gatherer](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/stream/Gatherer.html)
+- [Stream.gather](https://docs.oracle.com/en/java/javase/24/docs/api/java.base/java/util/stream/Stream.html)

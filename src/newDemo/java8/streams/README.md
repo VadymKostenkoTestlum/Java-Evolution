@@ -17,3 +17,10 @@ Files:
 - `Java8StreamsDemo.java` - presentation scenario.
 - `Order.java`, `Status.java` - small domain model.
 - `OrderSamples.java` - sample data for the live demo.
+
+## Official documentation
+
+- [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html)
+- [Collectors](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
+- [Comparator](https://docs.oracle.com/javase/8/docs/api/java/util/Comparator.html)
+- [Map](https://docs.oracle.com/javase/8/docs/api/java/util/Map.html)

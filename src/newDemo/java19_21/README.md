@@ -22,3 +22,10 @@ Connection to Java 26:
 - Java 21 virtual threads prepare the ground for structured concurrency.
 - Java 21 pattern switch and record patterns prepare the ground for Java 26
   primitive patterns.
+
+## Official documentation
+
+- [Virtual threads](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html)
+- [Pattern matching for switch](https://docs.oracle.com/en/java/javase/21/language/pattern-matching-switch.html)
+- [Record patterns](https://docs.oracle.com/en/java/javase/21/language/record-patterns.html)
+- [SequencedCollection API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/SequencedCollection.html)

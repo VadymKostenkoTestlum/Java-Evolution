@@ -15,7 +15,7 @@ public class UserRepository {
     private final Map<Integer, User> users = new HashMap<Integer, User>();
 
     UserRepository() {
-        users.put(42, new User(42, "Ada Lovelace", "ADA@EXAMPLE.COM", true));
+        users.put(11, new User(11, "Ada Lovelace", "ADA@EXAMPLE.COM", true));
         users.put(7, new User(7, "Grace Hopper", null, false));
     }
 

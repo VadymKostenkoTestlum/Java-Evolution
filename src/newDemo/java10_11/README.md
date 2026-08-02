@@ -19,3 +19,10 @@ Recommended live order:
 
 The demo classes contain the presentation scenario. Models, sample data, and
 server helpers are placed in separate files.
+
+## Official documentation
+
+- [Oracle Java SE 10 language updates: local-variable type inference](https://docs.oracle.com/javase/10/language/toc.htm)
+- [Oracle Java SE 11 language changes](https://docs.oracle.com/en/java/javase/11/language/java-language-changes-release.html)
+- [Java 11 HttpClient API package](https://docs.oracle.com/en/java/javase/11/docs/api/java.net.http/java/net/http/package-summary.html)
+- [Java launcher source-file mode](https://docs.oracle.com/en/java/javase/11/tools/java.html)

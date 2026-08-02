@@ -27,7 +27,7 @@ public class Java26StructuredConcurrencyDemo {
     private static void successPath(DashboardService dashboardService) throws InterruptedException {
         System.out.println("=== JEP 525: Structured Concurrency ===");
 
-        List<String> results = dashboardService.loadDashboard(42, false);
+        List<String> results = dashboardService.loadDashboard(11, false);
 
         System.out.println("All subtasks completed:");
         results.forEach(result -> System.out.println("- " + result));
@@ -38,7 +38,7 @@ public class Java26StructuredConcurrencyDemo {
         System.out.println("=== Failure path: one subtask fails ===");
 
         try {
-            dashboardService.loadDashboard(42, true);
+            dashboardService.loadDashboard(11, true);
         } catch (StructuredTaskScope.FailedException e) {
             System.out.println("The whole operation failed because a subtask failed.");
             System.out.println("Cause: " + e.getCause());

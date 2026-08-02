@@ -13,7 +13,7 @@ class PatternSamples {
     static Object[] values() {
         return new Object[] {
                 "hello java",
-                42,
+                11,
                 new UserProfile(7, "Grace Hopper"),
                 null
         };

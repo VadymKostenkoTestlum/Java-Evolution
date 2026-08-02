@@ -20,7 +20,7 @@ public class Java11HttpClientDemo {
 
     public static void main(String[] args) throws Exception {
         try (LocalUserServer server = LocalUserServer.start()) {
-            URI userUri = server.userUri(42);
+            URI userUri = server.userUri(11);
 
             createStandardClient(userUri);
             synchronousRequest(userUri);

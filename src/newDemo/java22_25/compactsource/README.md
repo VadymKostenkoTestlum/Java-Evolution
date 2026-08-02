@@ -18,3 +18,9 @@ jenv exec java --enable-preview src/newDemo/java22_25/compactsource/CompactSourc
 ```
 
 This file intentionally has no `package` declaration.
+
+## Official documentation
+
+- [Simple source files and instance main methods](https://docs.oracle.com/en/java/javase/24/language/simple-source-files-and-instance-main-methods.html)
+- [Java launcher](https://docs.oracle.com/en/java/javase/24/docs/specs/man/java.html)
+- [JEP 477: Implicitly Declared Classes and Instance Main Methods](https://openjdk.org/jeps/477)

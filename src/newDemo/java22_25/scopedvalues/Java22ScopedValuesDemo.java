@@ -26,7 +26,7 @@ public class Java22ScopedValuesDemo {
     private static void insideScope() {
         System.out.println("=== 2. Bind request context for a lexical scope ===");
 
-        RequestContext.where("req-2026-001", "user-42")
+        RequestContext.where("req-2026-001", "user-11")
                 .run(RequestPipeline::handleRequest);
 
         System.out.println();

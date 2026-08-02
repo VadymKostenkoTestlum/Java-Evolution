@@ -1,5 +1,7 @@
 package newDemo.java14_17.switches;
 
+import sun.reflect.ReflectionFactory;
+
 /**
  * Presentation demo for Java 14 switch expressions. It compares old switch statements with modern switch expressions, yield, and enum exhaustiveness.
  *
@@ -67,7 +69,6 @@ public class Java14SwitchExpressionsDemo {
 
     private static void multiLineBranchWithYield() {
         System.out.println("=== 3. Multi-line branch with yield ===");
-
         OrderStatus status = OrderStatus.PAID;
 
         String message = switch (status) {

@@ -29,3 +29,12 @@ Run:
 ```bash
 jenv exec java --enable-preview -cp /tmp/newdemo-java26-classes newDemo.java26.structuredconcurrency.Java26StructuredConcurrencyDemo
 ```
+
+## Official documentation
+
+- [Significant changes in JDK 26](https://docs.oracle.com/en/java/javase/26/migrate/significant-changes-jdk-26-release.html)
+- [Preparing for final field mutation restrictions](https://docs.oracle.com/en/java/javase/26/migrate/preparing-final-field-mutation-restrictions.html)
+- [Primitive types in patterns, instanceof, and switch](https://docs.oracle.com/en/java/javase/26/language/primitive-types-patterns-instanceof-switch.html)
+- [StructuredTaskScope API](https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/util/concurrent/StructuredTaskScope.html)
+- [LazyConstant API](https://docs.oracle.com/en/java/javase/26/docs/api/java.base/java/lang/LazyConstant.html)
+- [HttpClient API](https://docs.oracle.com/en/java/javase/26/docs/api/java.net.http/java/net/http/HttpClient.html)

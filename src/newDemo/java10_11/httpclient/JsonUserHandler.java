@@ -16,7 +16,7 @@ import java.nio.charset.StandardCharsets;
 class JsonUserHandler implements HttpHandler {
     @Override
     public void handle(HttpExchange exchange) throws IOException {
-        byte[] responseBody = "{\"id\":42,\"name\":\"Ada Lovelace\",\"active\":true}"
+        byte[] responseBody = "{\"id\":11,\"name\":\"Ada Lovelace\",\"active\":true}"
                 .getBytes(StandardCharsets.UTF_8);
 
         exchange.getResponseHeaders().add("Content-Type", "application/json");

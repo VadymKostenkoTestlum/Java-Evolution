@@ -18,3 +18,9 @@ Files:
 - `PaymentResult.java` - sealed interface.
 - `PaymentSuccess.java`, `PaymentFailure.java`, `PaymentPending.java` - permitted records.
 - `PaymentResultFormatter.java` - handling logic.
+
+## Official documentation
+
+- [Sealed classes and interfaces language guide](https://docs.oracle.com/en/java/javase/17/language/sealed-classes-and-interfaces.html)
+- [Class API: sealed-class reflection methods](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Class.html)
+- [Modifier API](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/reflect/Modifier.html)

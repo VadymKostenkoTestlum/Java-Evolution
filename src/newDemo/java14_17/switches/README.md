@@ -15,3 +15,9 @@ Files:
 
 - `Java14SwitchExpressionsDemo.java` - presentation scenario.
 - `OrderStatus.java` - enum used by the demo.
+
+## Official documentation
+
+- [Switch expressions and statements](https://docs.oracle.com/en/java/javase/17/language/switch-expressions-and-statements.html)
+- [Java Language Specification: switch statements](https://docs.oracle.com/javase/specs/jls/se17/html/jls-14.html#jls-14.11)
+- [Java Language Specification: switch expressions](https://docs.oracle.com/javase/specs/jls/se17/html/jls-15.html#jls-15.28)

@@ -17,3 +17,9 @@ Files:
 - `Java8OptionalDemo.java` - presentation scenario.
 - `User.java` - small domain model.
 - `UserRepository.java` - old null-returning API and Java 8 Optional-returning API.
+
+## Official documentation
+
+- [Optional](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html)
+- [Supplier](https://docs.oracle.com/javase/8/docs/api/java/util/function/Supplier.html)
+- [NoSuchElementException](https://docs.oracle.com/javase/8/docs/api/java/util/NoSuchElementException.html)

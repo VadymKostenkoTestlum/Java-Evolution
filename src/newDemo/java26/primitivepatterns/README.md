@@ -18,3 +18,10 @@ Files:
 - `Java26PrimitivePatternsDemo.java` - presentation scenario.
 - `MeasurementClassifier.java` - primitive switch example.
 - `ValueClassifier.java` - boxed object switch example.
+
+## Official documentation
+
+- [Primitive types in patterns, instanceof, and switch](https://docs.oracle.com/en/java/javase/26/language/primitive-types-patterns-instanceof-switch.html)
+- [Pattern matching overview](https://docs.oracle.com/en/java/javase/26/language/pattern-matching.html)
+- [Java SE 26 JLS changes for primitive patterns](https://docs.oracle.com/en/java/javase/26/docs/specs/primitive-types-in-patterns-instanceof-switch-jls.html)
+- [JEP 530: Primitive Types in Patterns, instanceof, and switch](https://openjdk.org/jeps/530)

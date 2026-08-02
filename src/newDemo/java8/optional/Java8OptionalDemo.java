@@ -22,7 +22,7 @@ public class Java8OptionalDemo {
     private static void beforeJava8NullChecks(UserRepository repository) {
         System.out.println("=== 1. Before Java 8: null checks ===");
 
-        User user = repository.findByIdOldStyle(42);
+        User user = repository.findByIdOldStyle(11);
 
         if (user != null && user.getEmail() != null) {
             System.out.println("Email: " + user.getEmail().toLowerCase());
@@ -36,7 +36,7 @@ public class Java8OptionalDemo {
     private static void java8OptionalPipeline(UserRepository repository) {
         System.out.println("=== 2. Java 8: Optional return type ===");
 
-        repository.findById(42)
+        repository.findById(11)
                 .map(User::getEmail)
                 .map(String::toLowerCase)
                 .ifPresent(email -> System.out.println("Email: " + email));
@@ -55,7 +55,7 @@ public class Java8OptionalDemo {
 
         System.out.println("Display name: " + displayName);
 
-        repository.findById(42)
+        repository.findById(11)
                 .filter(User::isActive)
                 .ifPresent(user -> System.out.println(user.getDisplayName() + " is active"));
 

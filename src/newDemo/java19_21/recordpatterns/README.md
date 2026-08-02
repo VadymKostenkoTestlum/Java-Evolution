@@ -18,3 +18,9 @@ Files:
 - `Point.java`, `Address.java`, `User.java` - record data model.
 - `UserCreated.java`, `UserDeleted.java` - event records.
 - `EventFormatter.java` - record patterns in switch.
+
+## Official documentation
+
+- [Record patterns](https://docs.oracle.com/en/java/javase/21/language/record-patterns.html)
+- [Pattern matching overview](https://docs.oracle.com/en/java/javase/21/language/pattern-matching.html)
+- [Record API](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Record.html)
